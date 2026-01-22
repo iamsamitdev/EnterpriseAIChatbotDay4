@@ -2,3 +2,7 @@
 00-setup-env/vllm/.venv/
 01-langchain-vllm/.venv/
 02-langchain-rag/.venv/
+03-langgraph/.venv/
+03-langgraph/.env
+04-backend-fastapi/.venv/
+04-backend-fastapi/.env
